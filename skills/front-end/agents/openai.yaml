@@ -1,0 +1,4 @@
+interface:
+  display_name: "Front End"
+  short_description: "Native Liquid Glass, spatial motion and Apple app engineering"
+  default_prompt: "Use $front-end to build the requested workflow, compare its glass and transitions against Orbit’s reference recordings and verify it on the target devices."

@@ -2,7 +2,7 @@
 
 ![A red laser traces the profile of a black basalt lion.](assets/mythos-mode.webp)
 
-I want my agent to show me the bug it reproduced, the test that caught it, and the runs behind its speedup claim. These 41 skills give you a way to ask for that work.
+I want my agent to show me the bug it reproduced, the test that caught it, and the runs behind its speedup claim. These 42 skills give you a way to ask for that work.
 
 [Install](#install) · [Try Mythos Mode](#see-mythos-mode-in-action) · [Pick a workflow](#pick-a-workflow) · [Browse the skills](#skill-directory) · [Supported agents](#supported-agents)
 
@@ -67,6 +67,7 @@ Open a guide for a copyable prompt, bundled tools, and related skills.
 
 | Skill | What it does | When to use it |
 | --- | --- | --- |
+| [`front-end`](skills/front-end/README.md) | Build native SwiftUI interfaces with Liquid Glass and transitions that follow the selected item. | You want to check how a screen looks and feels on iPhone and iPad. |
 | [`research-then-build`](skills/research-then-build/README.md) | Check live sources, inspect upstream code, and run the same acceptance tests on two options. | You need to pick a stack, dependency, or major upgrade. |
 | [`repo-map`](skills/repo-map/README.md) | Find entry points, heavily imported files, and test commands. | You just opened an unfamiliar codebase. |
 | [`spec-check`](skills/spec-check/README.md) | Turn vague requirements into checks and flag missing failure paths. | A feature or design needs testable acceptance criteria. |
